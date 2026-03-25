@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="IHM" version="4">
+  <OBJECT>
+    <ID name="IHM" mc="Standard.Package" uid="07ac0806-bd9b-472f-813d-d5583b6ec601"/>
+    <PID name="TME4" mc="Standard.Package" uid="cc361159-0b22-415e-adc0-263ffb63073b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[IHM]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedPackageImport">
+        <OBJECT>
+          <ID name="PackageImport" mc="Standard.PackageImport" uid="5c426ebe-ff0b-4e4d-ae1a-25e684945698"/>
+          <ATTRIBUTES>
+            <ATT name="Visibility">Private</ATT>
+            <ATT name="Name"><![CDATA[PackageImport]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="ImportedPackage">
+              <ID name="ARP" mc="Standard.Package" uid="d1e23eb5-e624-45be-bdba-ca561caa61ab"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="UIMenuActionListener" mc="Standard.Class" uid="78406b16-7508-4e56-91c7-b00ae7773de1"/>
+        <COMPID name="UIRepertoire" mc="Standard.Class" uid="89eb6008-f240-4e70-9db3-5215ef140fad"/>
+        <COMPID name="UIPersonne" mc="Standard.Class" uid="35322f31-7d41-4ba2-984c-2ed66723c16b"/>
+        <COMPID name="MyAssistant" mc="Standard.Class" uid="2753813c-f4d3-411a-ba7a-c056e2f721da"/>
+        <COMPID name="ConcreteObserver" mc="Standard.Class" uid="0359531f-4f4f-42c2-b81e-2d4b83c7f926"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

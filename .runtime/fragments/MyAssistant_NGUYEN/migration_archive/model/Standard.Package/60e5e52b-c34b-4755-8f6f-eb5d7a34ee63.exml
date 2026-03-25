@@ -1,0 +1,49 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="swing" version="4">
+  <OBJECT>
+    <ID name="swing" mc="Standard.Package" uid="60e5e52b-c34b-4755-8f6f-eb5d7a34ee63"/>
+    <PID name="javax" mc="Standard.Package" uid="52ff825b-f074-4302-b67a-e715da40a937"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[swing]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="JFrame" mc="Standard.Class" uid="81bfefc0-8c91-4c8e-9838-35412752d5f1"/>
+        <COMPID name="JLabel" mc="Standard.Class" uid="972769e3-d6d1-4fa3-8caa-7d3967170394"/>
+        <COMPID name="JMenuBar" mc="Standard.Class" uid="dfce2828-c84a-4757-9ee9-8f289a37c03e"/>
+        <COMPID name="JList" mc="Standard.Class" uid="f6b12eec-73f6-4e0c-b087-cec5b9a9d743"/>
+        <COMPID name="JPanel" mc="Standard.Class" uid="f19ead02-c8af-4d7f-9546-39d42f254339"/>
+        <COMPID name="JMenuItem" mc="Standard.Class" uid="e2663d7a-b69c-49f3-89bb-2dc1bc350ad6"/>
+        <COMPID name="JButton" mc="Standard.Class" uid="245e00df-fcfe-4757-bd20-d191f82a1b2b"/>
+        <COMPID name="JScrollPane" mc="Standard.Class" uid="8aebbca5-fe76-4560-ad8c-c12a4be104d4"/>
+        <COMPID name="JTextField" mc="Standard.Class" uid="232e01b0-d0c7-4d39-979b-842cef6b6dfa"/>
+        <COMPID name="event" mc="Standard.Package" uid="f04180f5-2115-4bf7-beb8-393b932f6dc0"/>
+        <COMPID name="JSplitPane" mc="Standard.Class" uid="51543916-f9cb-44dd-8cd4-6a5cc821cf67"/>
+        <COMPID name="JMenu" mc="Standard.Class" uid="235b78ff-9030-4fa3-85a4-2345eaf64627"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+      <COMP relation="Tag">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.TaggedValue" uid="99ae4259-a0b2-49d5-9bfd-0f988f5806b3"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Definition">
+              <FOREIGNID name="JavaExtern" mc="Infrastructure.TagType" uid="003800a8-0000-0197-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

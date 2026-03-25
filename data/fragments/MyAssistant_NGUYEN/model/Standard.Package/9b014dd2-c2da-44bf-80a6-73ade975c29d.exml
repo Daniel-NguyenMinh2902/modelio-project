@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="event" version="4">
+  <OBJECT>
+    <ID name="event" mc="Standard.Package" uid="9b014dd2-c2da-44bf-80a6-73ade975c29d"/>
+    <PID name="awt" mc="Standard.Package" uid="6dc1c818-803d-40ff-9a57-ce32eb3726d6"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[event]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="ActionListener" mc="Standard.Interface" uid="1d24e7c9-48e3-48da-9de0-1d94e9d5cd8a"/>
+        <COMPID name="WindowAdapter" mc="Standard.Class" uid="b29b3dbb-9d51-4268-b7ed-c7856c904085"/>
+        <COMPID name="WindowEvent" mc="Standard.Class" uid="827fcc79-c21c-4b30-9fb5-db0f9664d8d2"/>
+        <COMPID name="ActionEvent" mc="Standard.Class" uid="4395ac92-e1c3-4702-9220-4b3a3f95b83c"/>
+        <COMPID name="WindowListener" mc="Standard.Interface" uid="7a0f02e4-c41f-4c26-9443-38f9b4d7670e"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+      <COMP relation="Tag">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.TaggedValue" uid="caf79394-6bf9-484f-8a8a-f4eefc24574b"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Definition">
+              <FOREIGNID name="JavaExtern" mc="Infrastructure.TagType" uid="003800a8-0000-0197-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

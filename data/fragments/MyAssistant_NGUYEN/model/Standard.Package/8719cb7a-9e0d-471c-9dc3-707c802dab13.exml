@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="TME3" version="4">
+  <OBJECT>
+    <ID name="TME3" mc="Standard.Package" uid="8719cb7a-9e0d-471c-9dc3-707c802dab13"/>
+    <PID name="myassistant_nguyen" mc="Standard.Package" uid="999336a1-d631-480b-a87e-75091d0a84cb"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[TME3]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="java" mc="Standard.Package" uid="59531e69-e0d3-4a13-92e9-b9fd0b7c8fb1"/>
+        <COMPID name="javax" mc="Standard.Package" uid="1a0b78b5-6ece-431b-83ae-c4abd86d7cf2"/>
+        <COMPID name="repertoire" mc="Standard.Package" uid="6c1d923b-d247-457c-9409-0b300c245bbf"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

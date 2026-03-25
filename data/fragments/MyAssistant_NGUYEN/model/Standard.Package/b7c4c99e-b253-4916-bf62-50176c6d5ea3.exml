@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="swing" version="4">
+  <OBJECT>
+    <ID name="swing" mc="Standard.Package" uid="b7c4c99e-b253-4916-bf62-50176c6d5ea3"/>
+    <PID name="javax" mc="Standard.Package" uid="1a0b78b5-6ece-431b-83ae-c4abd86d7cf2"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[swing]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="JFrame" mc="Standard.Class" uid="8b698218-df74-4987-8322-69b58cda8fc7"/>
+        <COMPID name="JLabel" mc="Standard.Class" uid="22fdeed9-7ca6-45bc-8fee-ca0b5e5efdb0"/>
+        <COMPID name="JMenuBar" mc="Standard.Class" uid="84307a84-576f-4bb4-80c4-38653252e7b4"/>
+        <COMPID name="JList" mc="Standard.Class" uid="5d3364af-5eaa-486a-9072-e5ecba7837d7"/>
+        <COMPID name="JMenuItem" mc="Standard.Class" uid="865a9a13-ec1e-4904-a10e-9d3b663c192a"/>
+        <COMPID name="JButton" mc="Standard.Class" uid="b17f7a3a-769f-439f-ba23-e326446ed41f"/>
+        <COMPID name="JScrollPane" mc="Standard.Class" uid="f75a5b5f-ce1c-4e1f-a10d-b22e41321fb5"/>
+        <COMPID name="event" mc="Standard.Package" uid="c4579a61-6942-4858-870e-fd8a703ce55b"/>
+        <COMPID name="JSplitPane" mc="Standard.Class" uid="465d61cb-451d-4949-90bd-834006cfdeea"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+      <COMP relation="Tag">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.TaggedValue" uid="57c250be-dc8d-488e-bd82-40502d2768ac"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Definition">
+              <FOREIGNID name="JavaExtern" mc="Infrastructure.TagType" uid="003800a8-0000-0197-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

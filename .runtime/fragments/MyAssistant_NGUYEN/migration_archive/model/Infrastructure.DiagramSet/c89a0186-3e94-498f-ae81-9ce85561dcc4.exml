@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="MyAssistant_NGUYEN" version="4">
+  <OBJECT>
+    <ID name="MyAssistant_NGUYEN" mc="Infrastructure.DiagramSet" uid="c89a0186-3e94-498f-ae81-9ce85561dcc4"/>
+    <PID name="MyAssistant_NGUYEN" mc="Standard.Project" uid="8be3654a-2de6-4fec-b120-996880b7e21b"/>
+    <ATTRIBUTES>
+      <ATT name="Name"><![CDATA[MyAssistant_NGUYEN]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="repertoire" version="4">
+  <OBJECT>
+    <ID name="repertoire" mc="Standard.Package" uid="de23c561-a4a2-452a-b66f-0f9f34c98b05"/>
+    <PID name="Original" mc="Standard.Package" uid="97922d6a-1d96-4b93-9a75-734c628d792a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[repertoire]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Adresse" mc="Standard.Class" uid="87621867-0d8a-421d-bf6d-fbb119ad785c"/>
+        <COMPID name="MyAssistant" mc="Standard.Class" uid="cc283796-7186-42de-b8fb-8e75d2ecb274"/>
+        <COMPID name="Repertoire" mc="Standard.Class" uid="1d989841-57c6-4c64-ab06-01e9cc9e9bf9"/>
+        <COMPID name="Personne" mc="Standard.Class" uid="d42d2301-b4ad-46fb-bc74-eb0a0067d7ae"/>
+        <COMPID name="UIRepertoire" mc="Standard.Class" uid="ad77ffe7-13af-4827-a0b9-391d33e32246"/>
+        <COMPID name="UIMenuActionListener" mc="Standard.Class" uid="14e3c19e-6d97-4b85-b892-a4e29bc05d25"/>
+        <COMPID name="UIPersonne" mc="Standard.Class" uid="e266de9a-4aa3-4085-b54b-7b164c527c74"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

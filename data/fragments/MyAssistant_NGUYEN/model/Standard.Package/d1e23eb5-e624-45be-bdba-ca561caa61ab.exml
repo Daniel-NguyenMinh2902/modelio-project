@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="ARP" version="4">
+  <OBJECT>
+    <ID name="ARP" mc="Standard.Package" uid="d1e23eb5-e624-45be-bdba-ca561caa61ab"/>
+    <PID name="TME4" mc="Standard.Package" uid="cc361159-0b22-415e-adc0-263ffb63073b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[ARP]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Adresse" mc="Standard.Class" uid="eba6096f-ca19-4079-a44c-4522b0164bb0"/>
+        <COMPID name="Repertoire" mc="Standard.Class" uid="be096522-c5d0-4f4b-a135-1567dd86ff0e"/>
+        <COMPID name="Personne" mc="Standard.Class" uid="c303ede5-4222-413a-afa9-88468f12001e"/>
+        <COMPID name="Observer" mc="Standard.Class" uid="b4523527-033d-4ac0-bb1e-40ff52c26390"/>
+        <COMPID name="Subject" mc="Standard.Class" uid="ad0dfb24-1490-43a6-bf67-b8d8c35ce787"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="JavaPackage" mc="Infrastructure.Stereotype" uid="01ec23a8-0000-0126-0000-000000000000"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
